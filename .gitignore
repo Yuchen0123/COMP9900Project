@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Output data files
+output/
+datasets/output/
+*.jsonl
+*.txt
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+*.DS_Store
